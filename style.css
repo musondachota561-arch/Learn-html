@@ -1,5 +1,5 @@
 body {
-  background-color:#f4f4f4;
+  background-color: #f4f4f4;
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -10,7 +10,7 @@ main {
 
 nav a {
   color: green;
-  margin-right: 15px;
+  text-decoration: none;
 }
 
 h1 {
@@ -38,4 +38,27 @@ footer {
 img {
   max-width: 100%;
   height: auto;
+}
+
+.goal-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.goal-box {
+  padding: 15px;
+  background-color: #e0f7fa;
+  border-radius: 20px;
+  flex: 1;
+}
+
+header nav {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav a:hover {
+  color: orange;
 }
